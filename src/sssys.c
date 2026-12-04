@@ -1,6 +1,8 @@
 #include "sssys.h"
 #include "detectum.h"
 
+#define at(A, i, j) matrixf_at(A, i, j)
+
 void statespace_init(Statespace* ss, size_t Nx, size_t Nu, size_t Ny,
   float* x, float* y, float* A, float* B, float* C, float* D)
 {
